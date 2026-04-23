@@ -10,8 +10,7 @@ INDEX_URL = (
 
 @llm.hookimpl
 def register_fragment_loaders(register):
-    register("docs", docs_loader)
-    register("docs-preview", docs_loader_preview)
+    pass
 
 
 def docs_loader(package: str, preview: bool = False) -> llm.Fragment:
